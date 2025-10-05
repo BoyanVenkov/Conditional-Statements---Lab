@@ -1,0 +1,61 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35825.156 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "01Excellent Result", "01Excellent Result\01Excellent Result.csproj", "{E68F5A44-58B4-47E3-946D-51E3282CE9D4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "02.Greater Number", "02.Greater Number\02.Greater Number.csproj", "{1F781DA6-66D4-456A-B8EF-F34CE5CE4785}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "03 Even or Odd", "03 Even or Odd\03 Even or Odd.csproj", "{E354EF9D-8BB3-4AE8-A594-937571B17F80}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "04 Password Guess", "04 Password Guess\04 Password Guess.csproj", "{4789D49A-0FF7-44DC-9D2A-83905D7F18D5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "umber 100", "umber 100\umber 100.csproj", "{2D7C1CD7-7910-45B1-BB10-F7E54FF5BF3D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "06 Speed Info", "06 Speed Info\06 Speed Info.csproj", "{FDB0E910-D4D3-489B-A31D-B7A5C37F0F37}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "07Area of Figures", "07Area of Figures\07Area of Figures.csproj", "{6467A37B-3D30-45AC-B10B-9DAA51EBF292}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E68F5A44-58B4-47E3-946D-51E3282CE9D4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E68F5A44-58B4-47E3-946D-51E3282CE9D4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E68F5A44-58B4-47E3-946D-51E3282CE9D4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E68F5A44-58B4-47E3-946D-51E3282CE9D4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1F781DA6-66D4-456A-B8EF-F34CE5CE4785}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1F781DA6-66D4-456A-B8EF-F34CE5CE4785}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1F781DA6-66D4-456A-B8EF-F34CE5CE4785}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1F781DA6-66D4-456A-B8EF-F34CE5CE4785}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E354EF9D-8BB3-4AE8-A594-937571B17F80}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E354EF9D-8BB3-4AE8-A594-937571B17F80}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E354EF9D-8BB3-4AE8-A594-937571B17F80}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E354EF9D-8BB3-4AE8-A594-937571B17F80}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4789D49A-0FF7-44DC-9D2A-83905D7F18D5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4789D49A-0FF7-44DC-9D2A-83905D7F18D5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4789D49A-0FF7-44DC-9D2A-83905D7F18D5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4789D49A-0FF7-44DC-9D2A-83905D7F18D5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2D7C1CD7-7910-45B1-BB10-F7E54FF5BF3D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2D7C1CD7-7910-45B1-BB10-F7E54FF5BF3D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2D7C1CD7-7910-45B1-BB10-F7E54FF5BF3D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2D7C1CD7-7910-45B1-BB10-F7E54FF5BF3D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FDB0E910-D4D3-489B-A31D-B7A5C37F0F37}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FDB0E910-D4D3-489B-A31D-B7A5C37F0F37}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FDB0E910-D4D3-489B-A31D-B7A5C37F0F37}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FDB0E910-D4D3-489B-A31D-B7A5C37F0F37}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6467A37B-3D30-45AC-B10B-9DAA51EBF292}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6467A37B-3D30-45AC-B10B-9DAA51EBF292}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6467A37B-3D30-45AC-B10B-9DAA51EBF292}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6467A37B-3D30-45AC-B10B-9DAA51EBF292}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {29347FF3-1B7D-40DF-A08F-3DBE291254ED}
+	EndGlobalSection
+EndGlobal
